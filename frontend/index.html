@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Trading Bot Dashboard</title>
+  <script>
+    /* Use hash assignment, not location.replace — a full reload can race Vite's first module load and leave a blank screen. */
+    (function () {
+      var h = window.location.hash;
+      if (!h || h === "#") {
+        window.location.hash = "#/";
+      }
+    })();
+  </script>
+</head>
+<body>
+  <div id="root">
+    <div id="vite-boot" style="font-family:system-ui,sans-serif;padding:2rem;color:#cbd5e1;text-align:center;max-width:28rem;margin:0 auto">
+      <p style="margin:0 0 0.5rem;color:#94a3b8;font-size:14px">Loading dashboard…</p>
+      <p style="margin:0;font-size:12px;color:#64748b">If this text stays visible, press F12 → Console and fix any red errors (often a blocked script or the API not on port 8080).</p>
+    </div>
+  </div>
+  <script type="module" src="/src/index.jsx"></script>
+</body>
+</html>

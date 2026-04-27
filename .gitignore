@@ -1,0 +1,9 @@
+/backend/src/main/resources/static/**
+!/backend/src/main/resources/static/.gitkeep
+frontend/node_modules/
+tools/node/node_modules/
+frontend/build/
+frontend/dist/
+target/
+.idea/
+*.log
